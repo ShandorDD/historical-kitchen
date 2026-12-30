@@ -42,6 +42,7 @@ GB_PATH = os.path.join(BASE, "gb_generated.json")
 ESCO_PATH = os.path.join(BASE, "escoffier_generated.json")
 RAMSAY_PATH = os.path.join(BASE, "ramsay_generated.json")
 REGION_PATH = os.path.join(BASE, "region_generated.json")
+MP_PATH = os.path.join(BASE, "mp_generated.json")
 NOVELS_PATH = os.path.join(BASE, "novels_generated.json")
 GENERATED = []
 if os.path.exists(GEN_PATH):
@@ -58,6 +59,9 @@ if os.path.exists(RAMSAY_PATH):
         GENERATED = GENERATED + json.load(f)
 if os.path.exists(REGION_PATH):
     with open(REGION_PATH) as f:
+        GENERATED = GENERATED + json.load(f)
+if os.path.exists(MP_PATH):
+    with open(MP_PATH) as f:
         GENERATED = GENERATED + json.load(f)
 
 # The literary corpus is kept separate from the recipes: a passage from
@@ -238,6 +242,7 @@ SOURCE_ORDER = [
     ("curated", "Curated primaries"),
     ("escoffier", "Escoffier 1903"),
     ("tasting", "Tasting History"),
+    ("mp", "Meat & potatoes"),
     ("country", "Country cookery"),
     ("ramsay", "Gordon Ramsay"),
 ]
@@ -251,6 +256,11 @@ SOURCE_BLURB = {
                  "ones he took from the old French canon.",
     "tasting": "Max Miller's Tasting History, where each recipe is read "
                "in the context of the place and moment it came from.",
+    "mp": "The meat-and-potatoes core of the Victorian and early American "
+          "table: twenty-one receipts from Mrs. Beeton's 1861 Book of "
+          "Household Management, Eliza Acton's 1845 Modern Cookery and the "
+          "1908 Famous Old Receipts collection -- stews, hashes, cutlets "
+          "and pasties, transcribed verbatim with every odd measure kept.",
     "country": "The national cookery books of 1895-1925: foreign dishes, "
                "the Jewish community volumes, and the country-house "
                "repertories, in English for English kitchens.",
@@ -272,6 +282,8 @@ def source_group(r):
         return "escoffier"
     if sid.startswith("th-") or src.startswith("tasting history") or "tastinghistory" in url:
         return "tasting"
+    if sid.startswith("mp-"):
+        return "mp"
     if sid.startswith("reg-"):
         return "country"
     if sid.startswith("gb-"):
@@ -347,7 +359,10 @@ def validate():
         # not be is empty.
         if len(r.get("method", [])) < 1:
             problems.append(f"{rid}: no method steps")
-        if r.get("method") and len(" ".join(r["method"])) < 60:
+        # 55 admits a complete one-sentence Beeton mode (Barley Soup #116
+        # is 58 chars verbatim and cannot honestly be padded); anything
+        # shorter is a broken extraction.
+        if r.get("method") and len(" ".join(r["method"])) < 55:
             problems.append(f"{rid}: method too short to be usable")
         if not r.get("source"):
             problems.append(f"{rid}: no source citation")

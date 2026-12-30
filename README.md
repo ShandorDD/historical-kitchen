@@ -10,16 +10,17 @@ copy.
 
 ## What's in it
 
-**1,681 recipes**, c. 1740 BCE to 2025, every one traced to a source that was
+**1,702 recipes**, c. 1740 BCE to 2025, every one traced to a source that was
 downloaded and read — plus **945 food scenes** mined from 39 classic novels.
 
 | Source | Recipes | Notes |
 |---|---:|---|
-| Tasting History (Max Miller) | 339 | The full corpus — 380 pages, scraped from the sitemap |
-| Escoffier, *A guide to modern cookery* (1903) | 789 | Le Guide Culinaire, English translation |
+| Tasting History (Max Miller) | 323 | Full corpus scraped from the sitemap; 46 title-duplicates dropped at build time |
+| Escoffier, *A guide to modern cookery* (1903) | 787 | Le Guide Culinaire, English translation |
 | Gordon Ramsay, gordonramsay.com | 170 | His own recipe collection |
-| Gutenberg country cookery | 290 | *365 Foreign Dishes*, *Allied Cookery*, the Jewish International Cook Book, Meier's German cooking |
-| Gutenberg primary cookbooks | 22 | May (1660), Moxon (1720), *American Cookery* (1796) |
+| Gutenberg country cookery | 289 | *365 Foreign Dishes*, *Allied Cookery*, the Jewish International Cook Book, Meier's German cooking |
+| Gutenberg primary cookbooks | 83 | May (1660), Moxon (1720), *American Cookery* (1796) |
+| Meat and potatoes | 21 | Beeton (1861), Acton (1845), *Famous Old Receipts* (1908) — the stews, hashes, cutlets and pasties |
 | Hand-curated (Apicius, Forme of Cury, Randolph, Acton, Beeton, Child) | 29 | Verbatim quotes, period-oddity panels |
 
 ### The ten eras
@@ -49,8 +50,9 @@ passages, the books, the authors and the foods named.
 Selecting one filters the corpus and swaps the context panel.
 
 **Source filter** — the third axis: *whose book is this*. Curated primaries
-(13) · Escoffier 1903 (780) · Tasting History (339) · Country cookery (290) ·
-Gordon Ramsay (170). Without it, a reader hunting for Ramsay's 170 recipes
+(13) · Escoffier 1903 (788) · Tasting History (338) · Meat & potatoes (21) ·
+Country cookery (372) · Gordon Ramsay (170). Without it, a reader hunting for
+Ramsay's 170 recipes
 had no handle on them at all: every one sat in "post-war / British & Irish".
 
 **Cuisine filter** — the second axis: *where* rather than *when*. Twenty-four

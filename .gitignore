@@ -7,9 +7,6 @@ __pycache__/
 # generated JSON.
 data/sources/
 
-# Raw intermediate between extraction and conversion. The converted
-# files (region_generated.json, novels_generated.json) are the ones
-# the build reads and those ARE committed, so the site can be rebuilt
-# without re-running the extractors.
+# Raw intermediates between extraction and conversion.
 region_raw.json
 novels_food.json

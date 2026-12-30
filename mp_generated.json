@@ -1,0 +1,1626 @@
+[
+ {
+  "id": "mp-beeton-barley-soup",
+  "title": "Barley Soup",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 116",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "soup",
+   "beef",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "From the soups chapter of the 1861 Book of Household Management: shin of beef simmered three hours with pearl barley, onions and a generous six potatoes -- honest Victorian working-kitchen cooking, thickened by the barley itself. Average cost 2-1/2d; Time 3 hours.",
+  "source_text": "116. INGREDIENTS.--2 lbs. of shin of beef, 1/4 lb. of pearl barley, a large bunch of parsley, 4 onions, 6 potatoes, salt and pepper, 4 quarts of water. Mode.--Put in all the ingredients, and simmer gently for 3 hours. Time.--3 hours. Average cost, 2-1/2d. per quart. Seasonable all the year, but more suitable for winter. BARLEY.--This, in the order of cereal grasses, is, in Britain, the next plant to wheat in point of value, and exhibits several species and varieties. From what country it comes originally, is not known, but it was cultivated in the earliest ages of antiquity, as the Egyptians were afflicted with the loss of it in the ear, in the time of Moses. It was a favourite grain with the Athenians, but it was esteemed as an ignominious food by the Romans. Notwithstanding this, however, it was much used by them, as it was in former times by the English, and still is, in the Border counties, in Cornwall, and also in Wales. In other parts of England, it is used mostly for malting purposes. It is less nutritive than wheat; and in 100 parts, has of starch 79, gluten 6, saccharine matter 7, husk 8. It is, however, a lighter and less stimulating food than wheat, which renders a decoction of it well adapted for invalids whose digestion is weak. BREAD SOUP. (Economical.)",
+  "method": [
+   "Put in all the ingredients, and simmer gently for 3 hours."
+  ],
+  "ingredients": [
+   {
+    "name": "shin of beef",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "beef_shin",
+    "note": "2 lbs."
+   },
+   {
+    "name": "pearl barley",
+    "qty": 114,
+    "unit": "g",
+    "pantry": "grain",
+    "note": "1/4 lb."
+   },
+   {
+    "name": "a large bunch of parsley",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "parsley",
+    "note": ""
+   },
+   {
+    "name": "onions",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": ""
+   },
+   {
+    "name": "potatoes",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": ""
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": ""
+   },
+   {
+    "name": "water",
+    "qty": 3784,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "4 quarts"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-stew-soup-of-salt-meat",
+  "title": "Stew Soup of Salt Meat",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 185",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 6,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "corned beef",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "A thrifty dish from the salt-meat chapter of Beeton's 1861 manual: two pounds of salt beef or pork simmered long, then stretched with carrots, parsnips, turnips, potatoes and a whole cabbage and thickened with oatmeal or ground rice. She prices it at 3d. per quart without the meat and marks it seasonable in winter -- cooking from the salt barrel, six persons to a pot. Average cost 3d; Time 2 hours.",
+  "source_text": "185. INGREDIENTS.--Any pieces of salt beef or pork, say 2 lbs.; 4 carrots, 4 parsnips, 4 turnips, 4 potatoes, 1 cabbage, 2 oz. of oatmeal or ground rice, seasoning of salt and pepper, 2 quarts of water. Mode.--Cut up the meat small, add the water, and let it simmer for 23/4 hours. Now add the vegetables, cut in thin small slices; season, and boil for 1 hour. Thicken with the oatmeal, and serve. Time.--2 hours. Average cost, 3d. per quart without the meat. Seasonable in winter. Sufficient for 6 persons. Note.--If rice is used instead of oatmeal, put it in with the vegetables. STEW SOUP. I.",
+  "method": [
+   "Cut up the meat small, add the water, and let it simmer for 23/4 hours.",
+   "Now add the vegetables, cut in thin small slices; season, and boil for 1 hour.",
+   "Thicken with the oatmeal, and serve."
+  ],
+  "ingredients": [
+   {
+    "name": "pieces of salt beef or pork",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "beef_roast",
+    "note": "say 2 lbs., any pieces"
+   },
+   {
+    "name": "carrots",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": "4"
+   },
+   {
+    "name": "parsnips",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "mixed_veg",
+    "note": "4"
+   },
+   {
+    "name": "turnips",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "mixed_veg",
+    "note": "4"
+   },
+   {
+    "name": "potatoes",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "4"
+   },
+   {
+    "name": "cabbage",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "cabbage",
+    "note": "1"
+   },
+   {
+    "name": "oatmeal, or ground rice",
+    "qty": 57,
+    "unit": "g",
+    "pantry": "misc",
+    "note": "to thicken the soup"
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 1892,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "2 quarts"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-beef-steaks-with-fried-potatoes-biftek-aux-pommes-de-terre",
+  "title": "Beef-Steaks with Fried Potatoes (Biftek aux Pommes-de-Terre)",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 606",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "steak",
+   "fried potatoes",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Beeton's own 'a la mode Francaise' pairing in the beef chapter of her 1861 book: steaks broiled over a clear fire while potatoes fry to a nice brown in a quarter-pound of butter -- the steak-frites of the Victorian kitchen, published in Paris decades before the bistros claimed it. Average cost 1s.",
+  "source_text": "606. INGREDIENTS.--2 lbs. of steak, 8 potatoes, 1/4 lb. of butter, salt and pepper to taste, 1 teaspoonful of minced herbs. Mode.--Put the butter into a frying or sauté pan, set it over the fire, and let it get very hot; peel, and cut the potatoes into long thin slices; put them into the hot butter, and fry them till of a nice brown colour. Now broil the steaks over a bright clear fire, turning them frequently, that every part may be equally done: as they should not be thick, 5 minutes will broil them. Put the herbs and seasoning in the butter the potatoes were fried in, pour it under the steak, and place the fried potatoes round, as a garnish. To have this dish in perfection, a portion of the fillet of the sirloin should be used, as the meat is generally so much more tender than that of the rump, and the steaks should be cut about 1/3 of an inch in thickness. Time.--5 minutes to broil the steaks, and about the same time to fry the potatoes. Average cost, 1s. per lb. Sufficient for 4 persons. Seasonable all the year; but not so good in warm weather, as the meat cannot hang to get tender. BOILED AITCH-BONE OF BEEF.",
+  "method": [
+   "Put the butter into a frying or sauté pan, set it over the fire, and let it get very hot; peel, and cut the potatoes into long thin slices; put them into the hot butter, and fry them till of a nice brown colour.",
+   "Now broil the steaks over a bright clear fire, turning them frequently, that every part may be equally done: as they should not be thick, 5 minutes will broil them.",
+   "Put the herbs and seasoning in the butter the potatoes were fried in, pour it under the steak, and place the fried potatoes round, as a garnish.",
+   "To have this dish in perfection, a portion of the fillet of the sirloin should be used, as the meat is generally so much more tender than that of the rump, and the steaks should be cut about 1/3 of an inch in thickness."
+  ],
+  "ingredients": [
+   {
+    "name": "steak",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "beef_roast",
+    "note": "2 lbs."
+   },
+   {
+    "name": "potatoes",
+    "qty": 8,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": ""
+   },
+   {
+    "name": "butter",
+    "qty": 114,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "1/4 lb."
+   },
+   {
+    "name": "salt and pepper to taste",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": ""
+   },
+   {
+    "name": "minced herbs",
+    "qty": 5,
+    "unit": "ml",
+    "pantry": "herbs",
+    "note": "1 teaspoonful"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-broiled-beef-and-mushroom-sauce",
+  "title": "Broiled Beef and Mushroom Sauce",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 612",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "beef",
+   "mushrooms",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "A clever next-day dish from the beef chapter: slices of cold roast beef reheated in seasoned mushroom butter, served on mashed potatoes browned under the fire -- Beeton wasting nothing in 1861. Average cost exclusive of the meat, 8d; Time 1/4 hour.",
+  "source_text": "612. INGREDIENTS.--2 or 3 dozen small button mushrooms, 1 oz. of butter, salt and cayenne to taste, 1 tablespoonful of mushroom ketchup, mashed potatoes, slices of cold roast beef. Mode.--Wipe the mushrooms free from grit with a piece of flannel, and salt; put them in a stewpan with the butter, seasoning, and ketchup; stir over the fire until the mushrooms are quite done, when pour it in the middle of mashed potatoes, browned. Then place round the potatoes slices of cold roast beef, nicely broiled, over a clear fire. In making the mushroom sauce, the ketchup may be dispensed with, if there is sufficient gravy. Time.--1/4 hour. Average cost, exclusive of the meat, 8d. Seasonable from August to October. BROILED BEEF AND OYSTER SAUCE (Cold Meat Cookery).",
+  "method": [
+   "Wipe the mushrooms free from grit with a piece of flannel, and salt; put them in a stewpan with the butter, seasoning, and ketchup; stir over the fire until the mushrooms are quite done, when pour it in the middle of mashed potatoes, browned.",
+   "Then place round the potatoes slices of cold roast beef, nicely broiled, over a clear fire.",
+   "In making the mushroom sauce, the ketchup may be dispensed with, if there is sufficient gravy."
+  ],
+  "ingredients": [
+   {
+    "name": "small button mushrooms",
+    "qty": 24,
+    "unit": "ea",
+    "pantry": "mushrooms",
+    "note": "2-3 dozen"
+   },
+   {
+    "name": "butter",
+    "qty": 28,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "1 oz."
+   },
+   {
+    "name": "salt and cayenne to taste",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "chili_flakes",
+    "note": ""
+   },
+   {
+    "name": "mushroom ketchup",
+    "qty": 15,
+    "unit": "g",
+    "pantry": "catsup_mushroom",
+    "note": "1 tablespoonful"
+   },
+   {
+    "name": "mashed potatoes",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": ""
+   },
+   {
+    "name": "slices of cold roast beef",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "beef_roast",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-rib-of-beef-bones",
+  "title": "Rib of Beef Bones",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 644",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "thrift",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "The thrift recipe that proves nothing in a Victorian kitchen was thrown away: the bones left from a rib of beef, stewed with potatoes until every scrap of meat is coaxed off them. Beeton published it in the 1861 beef chapter with a cost in pennies. Average cost exclusive of the bones, 2d; Time 3/4 hour.",
+  "source_text": "644. INGREDIENTS.--Rib of beef bones, 1 onion chopped fine, a few slices of carrot and turnip, 1/4 pint of gravy. Mode.--The bones for this dish should have left on them a slight covering of meat; saw them into pieces 3 inches long; season them with pepper and salt, and put them into a stewpan with the remaining ingredients. Stew gently, until the vegetables are tender, and serve on a flat dish within walls of mashed potatoes. Time.--3/4 hour. Average cost, exclusive of the bones, 2d. Seasonable at any time. BEEF RISSOLES (Cold Meat Cookery).",
+  "method": [
+   "The bones for this dish should have left on them a slight covering of meat; saw them into pieces 3 inches long; season them with pepper and salt, and put them into a stewpan with the remaining ingredients.",
+   "Stew gently, until the vegetables are tender, and serve on a flat dish within walls of mashed potatoes."
+  ],
+  "ingredients": [
+   {
+    "name": "rib of beef bones",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "beef_roast",
+    "note": "with a slight covering of meat left on, sawn into 3-inch pieces"
+   },
+   {
+    "name": "onion, chopped fine",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "1"
+   },
+   {
+    "name": "slices of carrot and turnip",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": "a few"
+   },
+   {
+    "name": "gravy",
+    "qty": 118,
+    "unit": "ml",
+    "pantry": "broth",
+    "note": "1/4 pint"
+   },
+   {
+    "name": "mashed potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "to serve: walls of mashed potatoes around the dish"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-irish-stew",
+  "title": "Irish Stew",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 721",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "mutton",
+   "irish",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Receipt no. 721 in Beeton's 1861 mutton chapter: loin or neck of mutton layered with five pounds of potatoes and onions in barely a pint of water. Beeton follows it at once with a second, thriftier receipt (no. 722) using breast of mutton at half the cost. Average cost for this quantity, 2s; Time 2-1/2 hours.",
+  "source_text": "721. INGREDIENTS.--3 lbs. of the loin or neck of mutton, 5 lbs. of potatoes, 5 large onions, pepper and salt to taste, rather more than 1 pint of water. Mode.--Trim off some of the fat of the above quantity of loin or neck of mutton, and cut it into chops of a moderate thickness. Pare and halve the potatoes, and cut the onions into thick slices. Put a layer of potatoes at the bottom of a stewpan, then a layer of mutton and onions, and season with pepper and salt; proceed in this manner until the stewpan is full, taking care to have plenty of vegetables at the top. Pour in the water, and let it stew very gently for 2-1/2 hours, keeping the lid of the stewpan closely shut the whole time, and occasionally shaking it to prevent its burning. Time.--2-1/2 hours. Average cost, for this quantity, 2s. 8d. Sufficient for 5 or 6 persons. Seasonable.--More suitable for a winter dish. II.",
+  "method": [
+   "Trim off some of the fat of the above quantity of loin or neck of mutton, and cut it into chops of a moderate thickness.",
+   "Pare and halve the potatoes, and cut the onions into thick slices.",
+   "Put a layer of potatoes at the bottom of a stewpan, then a layer of mutton and onions, and season with pepper and salt; proceed in this manner until the stewpan is full, taking care to have plenty of vegetables at the top.",
+   "Pour in the water, and let it stew very gently for 2-1/2 hours, keeping the lid of the stewpan closely shut the whole time, and occasionally shaking it to prevent its burning."
+  ],
+  "ingredients": [
+   {
+    "name": "the loin or neck of mutton",
+    "qty": 1362,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "3 lbs"
+   },
+   {
+    "name": "potatoes",
+    "qty": 2270,
+    "unit": "g",
+    "pantry": "potato",
+    "note": "5 lbs"
+   },
+   {
+    "name": "large onions",
+    "qty": 5,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "5"
+   },
+   {
+    "name": "pepper and salt",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "rather more than"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-mutton-cutlets-with-mashed-potatoes",
+  "title": "Mutton Cutlets with Mashed Potatoes",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 732",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "mutton",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Mutton cutlets breaded and fried, served on mashed potatoes -- Sunday-table cooking from the mutton chapter of the 1861 Book of Household Management. Average cost for this quantity, 2s; Time 7 or 8 minutes.",
+  "source_text": "732. INGREDIENTS.--About 3 lbs. of the best end of the neck of mutton, salt and pepper to taste, mashed potatoes. Mode.--Procure a well-hung neck of mutton, saw off about 3 inches of the top of the bones, and cut the cutlets of a moderate thickness. Shape them by chopping off the thick part of the chine-bone; beat them flat with a cutlet-chopper, and scrape quite clean, a portion of the top of the bone. Broil them over a nice clear fire for about 7 or 8 minutes, and turn them frequently. Have ready some smoothly-mashed white potatoes; place these in the middle of the dish; when the cutlets are done, season with pepper and salt; arrange them round the potatoes, with the thick end of the cutlets downwards, and serve very hot and quickly. (See Coloured Plate.) Time.--7 or 8 minutes. Average cost, for this quantity, 2s. 4d. Sufficient for 5 or 6 persons. Seasonable at any time. Note.--Cutlets may be served in various ways; with peas, tomatoes, onions, sauce piquante, &c. MUTTON PIE (Cold Meat Cookery).",
+  "method": [
+   "Procure a well-hung neck of mutton, saw off about 3 inches of the top of the bones, and cut the cutlets of a moderate thickness.",
+   "Shape them by chopping off the thick part of the chine-bone; beat them flat with a cutlet-chopper, and scrape quite clean, a portion of the top of the bone.",
+   "Broil them over a nice clear fire for about 7 or 8 minutes, and turn them frequently.",
+   "Have ready some smoothly-mashed white potatoes; place these in the middle of the dish; when the cutlets are done, season with pepper and salt; arrange them round the potatoes, with the thick end of the cutlets downwards, and serve very hot and quickly.",
+   "(See Coloured Plate.)"
+  ],
+  "ingredients": [
+   {
+    "name": "the best end of the neck of mutton",
+    "qty": 1362,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "about 3 lbs., cut into cutlets"
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "smoothly-mashed potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "to serve the cutlets on, heaped in the middle of the dish"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-roast-shoulder-of-mutton",
+  "title": "Roast Shoulder of Mutton",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 739",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "roast",
+   "mutton",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "A plain Victorian roast from Beeton's 1861 mutton chapter. Her mode notes the two period ways of finishing it: baked potatoes around the joint, or the shoulder boned, stuffed with forcemeat and baked with sliced potatoes in the dripping-pan. Average cost 8d; Time A shoulder of mutton weighing 6 or 7 lbs., 1-1/2 hour.",
+  "source_text": "739. INGREDIENTS.--Shoulder of mutton; a little salt. Mode.--Put the joint down to a bright, clear fire; flour it well, and keep continually basting. About 1/4 hour before serving, draw it near the fire, that the outside may acquire a nice brown colour, but not sufficiently near to blacken the fat. Sprinkle a little fine salt over the meat, empty the dripping-pan of its contents, pour in a little boiling water slightly salted, and strain this over the joint. Onion sauce, or stewed Spanish onions, are usually sent to table with this dish, and sometimes baked potatoes. Time.--A shoulder of mutton weighing 6 or 7 lbs., 1-1/2 hour. Average cost, 8d. per lb. Sufficient for 5 or 6 persons. Seasonable at any time. Note.--Shoulder of mutton may be dressed in a variety of ways; boiled, and served with onion sauce; boned, and stuffed with a good veal forcemeat; or baked, with sliced potatoes in the dripping-pan. THE ETTRICK SHEPHERD.--James Hogg was perhaps the most remarkable man that ever wore the maud of a shepherd. Under the garb, aspect, and bearing of a rude peasant (and rude enough he was in most of these things, even after no inconsiderable experience of society), the world soon discovered a true poet. He taught himself to write, by copying the letters of a printed book as he lay watching his flock on the hillside, and believed that he had reached the utmost pitch of his ambition when he first found that his artless rhymes could touch the heart of the ewe-milker who partook the shelter of his mantle during the passing storm. If \"the shepherd\" of Professor Wilson's \"Noctes Ambrosianae\" may be taken as a true portrait of James Hogg, we must admit that, for quaintness of humour, the poet of Ettrick Forest had few rivals. Sir Walter Scott said that Hogg's thousand little touches of absurdity afforded him more entertainment than the best comedy that ever set the pit in a roar. Among the written productions of the shepherd-poet, is an account of his own experiences in sheep-tending, called \"The Shepherd's Calender.\" This work contains a vast amount of useful information upon sheep, their diseases, habits, and management. The Ettrick Shepherd died in 1835. SHEEP'S BRAINS, EN MATELOTE (an Entree).",
+  "method": [
+   "Put the joint down to a bright, clear fire; flour it well, and keep continually basting.",
+   "About 1/4 hour before serving, draw it near the fire, that the outside may acquire a nice brown colour, but not sufficiently near to blacken the fat.",
+   "Sprinkle a little fine salt over the meat, empty the dripping-pan of its contents, pour in a little boiling water slightly salted, and strain this over the joint.",
+   "Onion sauce, or stewed Spanish onions, are usually sent to table with this dish, and sometimes baked potatoes."
+  ],
+  "ingredients": [
+   {
+    "name": "shoulder of mutton",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "mutton",
+    "note": "1"
+   },
+   {
+    "name": "salt",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "to serve with the roast"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-lamb-chops",
+  "title": "Lamb Chops",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 746",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "lamb",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "From the lamb chapter of Beeton's 1861 manual: a fine loin trimmed of its flap and cut into three-quarter-inch chops, broiled over a bright clear fire to a pale brown, served very hot and garnished with crisped parsley or set on mashed potatoes. She allows two chops a person, in season from Easter to Michaelmas. Average cost 1s; Time About 8 or 10 minutes.",
+  "source_text": "746. INGREDIENTS.--Loin of lamb, pepper and salt to taste. Mode.--Trim off the flap from a fine loin of lamb, aid cut it into chops about 3/4 inch in thickness. Have ready a bright clear fire; lay the chops on a gridiron, and broil them of a nice pale brown, turning them when required. Season them with pepper and salt; serve very hot and quickly, and garnish with crisped parsley, or place them on mashed potatoes. Asparagus, spinach, or peas are the favourite accompaniments to lamb chops. Time.--About 8 or 10 minutes. Average cost, 1s. per lb. Sufficient.--Allow 2 chops to each person. Seasonable from Easter to Michaelmas. LAMB CUTLETS AND SPINACH (an Entree).",
+  "method": [
+   "Trim off the flap from a fine loin of lamb, aid cut it into chops about 3/4 inch in thickness.",
+   "Have ready a bright clear fire; lay the chops on a gridiron, and broil them of a nice pale brown, turning them when required.",
+   "Season them with pepper and salt; serve very hot and quickly, and garnish with crisped parsley, or place them on mashed potatoes.",
+   "Asparagus, spinach, or peas are the favourite accompaniments to lamb chops."
+  ],
+  "ingredients": [
+   {
+    "name": "loin of lamb",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "mutton",
+    "note": "trimmed, and cut into neat chops"
+   },
+   {
+    "name": "pepper and salt",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "mashed potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "to serve the chops on, when not garnished with crisped parsley"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-veal-a-la-bourgeoise",
+  "title": "Veal a la Bourgeoise",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 869",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "veal",
+   "french",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "The veal chapter's nod to French domestic cooking in the 1861 book: two to three pounds of loin or neck of veal fried brown, then stewed two hours on a slow fire with lean bacon, young carrots, green onions, pounded mace and savoury herbs, the gravy finished with tomato sauce and ketchup and served over new potatoes and green peas. Average cost 2s; Time 2 hours.",
+  "source_text": "869. INGREDIENTS.--2 to 3 lbs. of the loin or neck of veal, 10 or 12 young carrots, a bunch of green onions, 2 slices of lean bacon, 2 blades of pounded mace, 1 bunch of savoury herbs, pepper and salt to taste, a few new potatoes, 1 pint of green peas. Mode.--Cut the veal into cutlets, trim them, and put the trimmings into a stewpan with a little butter; lay in the cutlets and fry them a nice brown colour on both sides. Add the bacon, carrots, onions, spice, herbs, and seasoning; pour in about a pint of boiling water, and stew gently for 2 hours on a very slow fire. When done, skim off the fat, take out the herbs, and flavour the gravy with a little tomato sauce and ketchup. Have ready the peas and potatoes, boiled separately; put them with the veal, and serve. Time.--2 hours. Average cost, 2s. 9d. Sufficient for 5 or 6 persons. Seasonable from June to August with peas;--rather earlier when these are omitted. SCOTCH COLLOPS (Cold Meat Cookery).",
+  "method": [
+   "Cut the veal into cutlets, trim them, and put the trimmings into a stewpan with a little butter; lay in the cutlets and fry them a nice brown colour on both sides.",
+   "Add the bacon, carrots, onions, spice, herbs, and seasoning; pour in about a pint of boiling water, and stew gently for 2 hours on a very slow fire.",
+   "When done, skim off the fat, take out the herbs, and flavour the gravy with a little tomato sauce and ketchup.",
+   "Have ready the peas and potatoes, boiled separately; put them with the veal, and serve."
+  ],
+  "ingredients": [
+   {
+    "name": "the loin or neck of veal",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "veal",
+    "note": "2-3 lbs."
+   },
+   {
+    "name": "young carrots",
+    "qty": 10,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": "10-12 ea"
+   },
+   {
+    "name": "a bunch of green onions",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": ""
+   },
+   {
+    "name": "slices of lean bacon",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "bacon",
+    "note": ""
+   },
+   {
+    "name": "blades of pounded mace",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "mace",
+    "note": ""
+   },
+   {
+    "name": "bunch of savoury herbs",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "herbs",
+    "note": ""
+   },
+   {
+    "name": "pepper and salt to taste",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": ""
+   },
+   {
+    "name": "a few new potatoes",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": ""
+   },
+   {
+    "name": "green peas",
+    "qty": 473,
+    "unit": "g",
+    "pantry": "peas",
+    "note": "1 pint"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-stewed-veal-with-peas-young-carrots-and-new-potatoes",
+  "title": "Stewed Veal with Peas, Young Carrots and New Potatoes",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 905",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 6,
+  "tags": [
+   "meat and potatoes",
+   "veal",
+   "stew",
+   "spring",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Receipt no. 905 of the veal chapter: loin or neck of veal roasted for colour, then stewed with the first spring vegetables -- peas, young carrots and a dozen new potatoes -- finished with lemon-juice and mushroom ketchup. Seasonable in spring, when each vegetable arrives at its best. Average cost 9d; Time 3 hours.",
+  "source_text": "905. INGREDIENTS.--3 or 4 lbs. of the loin or neck of veal, 15 young carrots, a few green onions, 1 pint of green peas, 12 new potatoes, a bunch of savoury herbs, pepper and salt to taste, 1 tablespoonful of lemon-juice, 2 tablespoonfuls of tomato sauce, 2 tablespoonfuls of mushroom ketchup. Mode.--Dredge the meat with flour, and roast or bake it for about 3/4 hour: it should acquire a nice brown colour. Put the meat into a stewpan with the carrots, onions, potatoes, herbs, pepper, and salt; pour over it sufficient boiling water to cover it, and stew gently for 2 hours. Take out the meat and herbs, put it in a deep dish, skim off all the fat from the gravy, and flavour it with lemon-juice, tomato sauce, and mushroom ketchup in the above proportion. Have ready a pint of green peas boiled; put these with the meat, pour over it the gravy, and serve. The dish may be garnished with a few forcemeat balls. The meat, when preferred, may be cut into chops, and floured and fried instead of being roasted; and any part of veal dressed in this way will be found extremely savoury and good. Time.--3 hours. Average cost, 9d. per lb. Sufficient for 6 or 7 persons. Seasonable, with peas, from June to August. BAKED SWEETBREADS (an Entree).",
+  "method": [
+   "Dredge the meat with flour, and roast or bake it for about 3/4 hour: it should acquire a nice brown colour.",
+   "Put the meat into a stewpan with the carrots, onions, potatoes, herbs, pepper, and salt; pour over it sufficient boiling water to cover it, and stew gently for 2 hours.",
+   "Take out the meat and herbs, put it in a deep dish, skim off all the fat from the gravy, and flavour it with lemon-juice, tomato sauce, and mushroom ketchup in the above proportion.",
+   "Have ready a pint of green peas boiled; put these with the meat, pour over it the gravy, and serve.",
+   "The dish may be garnished with a few forcemeat balls.",
+   "The meat, when preferred, may be cut into chops, and floured and fried instead of being roasted; and any part of veal dressed in this way will be found extremely savoury and good."
+  ],
+  "ingredients": [
+   {
+    "name": "the loin or neck of veal",
+    "qty": 1362,
+    "unit": "g",
+    "pantry": "veal",
+    "note": "3-4 lbs."
+   },
+   {
+    "name": "young carrots",
+    "qty": 15,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": ""
+   },
+   {
+    "name": "a few green onions",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": ""
+   },
+   {
+    "name": "green peas",
+    "qty": 473,
+    "unit": "g",
+    "pantry": "peas",
+    "note": "1 pint"
+   },
+   {
+    "name": "new potatoes",
+    "qty": 12,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": ""
+   },
+   {
+    "name": "a bunch of savoury herbs",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "herbs",
+    "note": ""
+   },
+   {
+    "name": "pepper and salt to taste",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": ""
+   },
+   {
+    "name": "lemon-juice",
+    "qty": 15,
+    "unit": "ml",
+    "pantry": "lemon",
+    "note": "1 tablespoonful"
+   },
+   {
+    "name": "tomato sauce",
+    "qty": 30,
+    "unit": "g",
+    "pantry": "tomatoes",
+    "note": "2 tablespoonfuls"
+   },
+   {
+    "name": "mushroom ketchup",
+    "qty": 30,
+    "unit": "g",
+    "pantry": "catsup_mushroom",
+    "note": "2 tablespoonfuls"
+   }
+  ]
+ },
+ {
+  "id": "mp-beeton-potato-pasty",
+  "title": "Potato Pasty",
+  "era": "victorian",
+  "year": "1861",
+  "region": "England",
+  "source": "Isabella Beeton, Mrs. Beeton's Book of Household Management (1861), no. 1332",
+  "source_url": "https://www.gutenberg.org/ebooks/10136",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "pie",
+   "beef",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "A two-crust family pie from the pastry chapter of the 1861 book: rump-steak or mutton cutlets under a lid of mashed potato, baked in a purpose-made pasty pan. Beeton gives it a chapter illustration of its own, pan and all. Average cost 2s; Time 40 to 60 minutes.",
+  "source_text": "1332. INGREDIENTS.--1-1/2 lb. of rump-steak or mutton cutlets, pepper and salt to taste, 1/3 pint of weak broth or gravy, 1 oz. of butter, mashed potatoes. Mode.--Place the meat, cut in small pieces, at the bottom of the pan; season it with pepper and salt, and add the gravy and butter broken, into small pieces. Put on the perforated plate, with its valve-pipe screwed on, and fill up the whole space to the top of the tube with nicely-mashed potatoes mixed with a little milk, and finish the surface of them in any ornamental manner. If carefully baked, the potatoes will be covered with a delicate brown crust, retaining all the savoury steam rising from the meat. Send it to table as it comes from the oven, with a napkin folded round it. Time.--40 to 60 minutes. Average cost, 2s. Sufficient for 4 or 5 persons. Seasonable at any time. POTATO PUDDING.",
+  "method": [
+   "Place the meat, cut in small pieces, at the bottom of the pan; season it with pepper and salt, and add the gravy and butter broken, into small pieces.",
+   "Put on the perforated plate, with its valve-pipe screwed on, and fill up the whole space to the top of the tube with nicely-mashed potatoes mixed with a little milk, and finish the surface of them in any ornamental manner.",
+   "If carefully baked, the potatoes will be covered with a delicate brown crust, retaining all the savoury steam rising from the meat.",
+   "Send it to table as it comes from the oven, with a napkin folded round it."
+  ],
+  "ingredients": [
+   {
+    "name": "rump-steak or mutton cutlets",
+    "qty": 681,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "1-1/2 lbs"
+   },
+   {
+    "name": "pepper and salt",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "weak broth or gravy",
+    "qty": 158,
+    "unit": "ml",
+    "pantry": "broth",
+    "note": "1/3 pint"
+   },
+   {
+    "name": "butter",
+    "qty": 28,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "1 oz"
+   },
+   {
+    "name": "smoothly-mashed potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "spread over the dish as a crust"
+   }
+  ]
+ },
+ {
+  "id": "mp-a-common-hash-of-cold-beef-or-mutton",
+  "title": "A Common Hash of Cold Beef or Mutton",
+  "era": "victorian",
+  "year": "1845",
+  "region": "England",
+  "source": "Eliza Acton, Modern Cookery for Private Families (1845), 'A Common Hash of Cold Beef or Mutton'",
+  "source_url": "https://www.gutenberg.org/ebooks/72482",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "hash",
+   "beef",
+   "leftovers",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Acton's 1845 method for the everyday hash: the bones and trimmings stewed down into gravy, the sliced meat heated in it without boiling. 'Boiled potatoes are sometimes sliced hot into a very common hash' -- the potato is the period garnish. Her observation warns that boiled hash turns hard and can only be saved by long stewing.",
+  "source_text": "A COMMON HASH OF COLD BEEF OR MUTTON. Take the meat from the bones, slice it small, trim off the brown edges, and stew down the trimmings with the bones well broken, an onion, a bunch of thyme and parsley, a carrot cut into thick slices, a few peppercorns, four cloves, some salt, and a pint and a half of water. When this is reduced to little more than three quarters of a pint, strain it, clear it from the fat, thicken it with a large dessertspoonful of rice flour, or rather less of arrow-root, add salt and pepper if needed, boil the whole for a few minutes, then lay in the meat and heat it well. Boiled potatoes are sometimes sliced hot into a very common hash. Obs.—The cook should be reminded that if the meat in a hash or mince be allowed to boil, it will immediately become hard, and can then only be rendered eatable by very long stewing, which is by no means desirable for meat which is already sufficiently cooked.",
+  "method": [
+   "A COMMON HASH OF COLD BEEF OR MUTTON.",
+   "Take the meat from the bones, slice it small, trim off the brown edges, and stew down the trimmings with the bones well broken, an onion, a bunch of thyme and parsley, a carrot cut into thick slices, a few peppercorns, four cloves, some salt, and a pint and a half of water.",
+   "When this is reduced to little more than three quarters of a pint, strain it, clear it from the fat, thicken it with a large dessertspoonful of rice flour, or rather less of arrow-root, add salt and pepper if needed, boil the whole for a few minutes, then lay in the meat and heat it well.",
+   "Boiled potatoes are sometimes sliced hot into a very common hash.",
+   "Obs.—The cook should be reminded that if the meat in a hash or mince be allowed to boil, it will immediately become hard, and can then only be rendered eatable by very long stewing, which is by no means desirable for meat which is already sufficiently cooked."
+  ],
+  "ingredients": [
+   {
+    "name": "sliced cold roast beef or mutton",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "mutton",
+    "note": "neat thin slices, brown edges trimmed off"
+   },
+   {
+    "name": "bones and trimmings of the joint",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "misc",
+    "note": "stewed down, the bones well broken"
+   },
+   {
+    "name": "onion",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "1"
+   },
+   {
+    "name": "bunch of thyme and parsley",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "parsley",
+    "note": "1"
+   },
+   {
+    "name": "carrot",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": "cut into thick slices"
+   },
+   {
+    "name": "peppercorns",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "pepper",
+    "note": "a few"
+   },
+   {
+    "name": "cloves",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "cloves",
+    "note": "4"
+   },
+   {
+    "name": "water",
+    "qty": 710,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "reduced to little more than three quarters of a pint"
+   },
+   {
+    "name": "rice flour or arrow-root",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "flour",
+    "note": "a large dessertspoonful of rice flour, or rather less of arrow-root, to thicken"
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "added to the gravy if needed"
+   },
+   {
+    "name": "boiled potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "optional: sliced hot into a very common hash"
+   }
+  ]
+ },
+ {
+  "id": "mp-norman-harrico",
+  "title": "Norman Harrico",
+  "era": "victorian",
+  "year": "1845",
+  "region": "England",
+  "source": "Eliza Acton, Modern Cookery for Private Families (1845), 'Norman Harrico'",
+  "source_url": "https://www.gutenberg.org/ebooks/72482",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "veal",
+   "norman",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Acton's 1845 receipt for the Norman peasants' harricot -- lean beef stewed with onions, carrots and potatoes in broth. She notes it as a dish 'in high favour' across the Channel and economical with it.",
+  "source_text": "NORMAN HARRICO. Brown in a stewpan or fry lightly, after having sprinkled them with pepper, salt, and flour, from two to three pounds of veal cutlets. If taken from the neck or loin, chop the bones very short, and trim away the greater portion of the fat. Arrange them as flat as they can be in a saucepan; give a pint of water a boil in the pan in which they have been browned, and pour it on them; add a small faggot of parsley, and, should the flavour be liked, one of green onions also. Let the meat simmer softly for half an hour; then cover it with small new potatoes which have had a single boil in water, give the saucepan a shake, and let the harrico stew very gently for another half hour, or until the potatoes are quite done, and the veal is tender. When the cutlets are thick and the potatoes approaching their full size, more time will be required for the meat, and the vegetables may be at once divided: if extremely young they will need the previous boil. Before the harrico is served, skim the fat from it, and add salt and pepper should it not be sufficiently seasoned. A few bits of lean ham, or shoulder of bacon browned with the veal, will much improve this dish, and for some tastes, a little acid will render it more agreeable. Very delicate pork chops may be dressed in the same way. A cutlet taken from the fillet and freed from fat and skin, answers best for this dish. Additional vegetables, cooked apart, can be added to it after it is dished. Peas boiled very green and well drained, or young carrots sliced and stewed tender in butter, are both well suited to it. Veal, 2 to 3 lbs.; water (or gravy), 1 pint; new potatoes 1-1/2 to 2 lbs.; faggot, parsley, and green onions: 1 hour or more.",
+  "method": [
+   "NORMAN HARRICO.",
+   "Brown in a stewpan or fry lightly, after having sprinkled them with pepper, salt, and flour, from two to three pounds of veal cutlets.",
+   "If taken from the neck or loin, chop the bones very short, and trim away the greater portion of the fat.",
+   "Arrange them as flat as they can be in a saucepan; give a pint of water a boil in the pan in which they have been browned, and pour it on them; add a small faggot of parsley, and, should the flavour be liked, one of green onions also.",
+   "Let the meat simmer softly for half an hour; then cover it with small new potatoes which have had a single boil in water, give the saucepan a shake, and let the harrico stew very gently for another half hour, or until the potatoes are quite done, and the veal is tender.",
+   "When the cutlets are thick and the potatoes approaching their full size, more time will be required for the meat, and the vegetables may be at once divided: if extremely young they will need the previous boil.",
+   "Before the harrico is served, skim the fat from it, and add salt and pepper should it not be sufficiently seasoned.",
+   "A few bits of lean ham, or shoulder of bacon browned with the veal, will much improve this dish, and for some tastes, a little acid will render it more agreeable.",
+   "Very delicate pork chops may be dressed in the same way.",
+   "A cutlet taken from the fillet and freed from fat and skin, answers best for this dish.",
+   "Additional vegetables, cooked apart, can be added to it after it is dished.",
+   "Peas boiled very green and well drained, or young carrots sliced and stewed tender in butter, are both well suited to it.",
+   "Veal, 2 to 3 lbs.; water (or gravy), 1 pint; new potatoes 1-1/2 to 2 lbs.; faggot, parsley, and green onions: 1 hour or more."
+  ],
+  "ingredients": [
+   {
+    "name": "veal cutlets",
+    "qty": 1362,
+    "unit": "g",
+    "pantry": "veal",
+    "note": "from two to three pounds, taken from the neck or loin"
+   },
+   {
+    "name": "water",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "boiled in the pan the meat was browned in"
+   },
+   {
+    "name": "small new potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "given a single boil before joining the stew"
+   },
+   {
+    "name": "parsley",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "parsley",
+    "note": "a small faggot, minced into the stew"
+   },
+   {
+    "name": "green onions",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "if liked"
+   },
+   {
+    "name": "pepper, salt and flour",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "sprinkled over the meat before browning"
+   }
+  ]
+ },
+ {
+  "id": "mp-an-irish-stew-acton",
+  "title": "An Irish Stew (Acton)",
+  "era": "victorian",
+  "year": "1845",
+  "region": "England",
+  "source": "Eliza Acton, Modern Cookery for Private Families (1845), 'An Irish Stew (Acton)'",
+  "source_url": "https://www.gutenberg.org/ebooks/72482",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "mutton",
+   "irish",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Acton sets down the Irish national dish in her 1845 Modern Cookery with strict instructions: small thick mutton cutlets, pared potatoes in layers, and the fat trimmed so the stew eats clean. 'The Irish would consider it a disgrace to have it greasy.' She follows with a baked variant of her own.",
+  "source_text": "AN IRISH STEW. Take two pounds of small thick mutton cutlets with or without fat, according to the taste of the persons to whom the stew is to be served; take also four pounds of good potatoes, weighed after they are pared; slice them thick, and put a portion of them in a flat layer into a large thick saucepan or stewpan; season the mutton well with pepper, and place some of it on the potatoes; cover it with another layer, and proceed in the same manner with all, reserving plenty of the vegetable for the top; pour in three quarters of a pint of cold water, and add, when the stew begins to boil, an ounce of salt; let it simmer gently for two hours, and serve it very hot. When the addition of onion is liked, strew some minced over the potatoes. Mutton cutlets, 2 lbs.; potatoes, 4 lbs.; pepper, 1/2 oz.; salt, 1 oz.; water, 3/4 pint: 2 hours. Obs.—For a real Irish stew the potatoes should be boiled to a mash: an additional quarter of an hour may be necessary for the full quantity here, but for half of it two hours are quite sufficient.",
+  "method": [
+   "AN IRISH STEW.",
+   "Take two pounds of small thick mutton cutlets with or without fat, according to the taste of the persons to whom the stew is to be served; take also four pounds of good potatoes, weighed after they are pared; slice them thick, and put a portion of them in a flat layer into a large thick saucepan or stewpan; season the mutton well with pepper, and place some of it on the potatoes; cover it with another layer, and proceed in the same manner with all, reserving plenty of the vegetable for the top; pour in three quarters of a pint of cold water, and add, when the stew begins to boil, an ounce of salt; let it simmer gently for two hours, and serve it very hot.",
+   "When the addition of onion is liked, strew some minced over the potatoes.",
+   "Obs.—For a real Irish stew the potatoes should be boiled to a mash: an additional quarter of an hour may be necessary for the full quantity here, but for half of it two hours are quite sufficient."
+  ],
+  "ingredients": [
+   {
+    "name": "small thick mutton cutlets",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "2 lbs"
+   },
+   {
+    "name": "good potatoes, pared and weighed",
+    "qty": 1816,
+    "unit": "g",
+    "pantry": "potato",
+    "note": "4 lbs"
+   },
+   {
+    "name": "pepper",
+    "qty": 14,
+    "unit": "g",
+    "pantry": "pepper",
+    "note": "seasoned well"
+   },
+   {
+    "name": "salt",
+    "qty": 28,
+    "unit": "g",
+    "pantry": "salt",
+    "note": "1 oz"
+   },
+   {
+    "name": "cold water",
+    "qty": 355,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "3/4 pint"
+   },
+   {
+    "name": "minced onion",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "optional: strewed between the layers of potatoes when liked"
+   }
+  ]
+ },
+ {
+  "id": "mp-a-baked-irish-stew",
+  "title": "A Baked Irish Stew",
+  "era": "victorian",
+  "year": "1845",
+  "region": "England",
+  "source": "Eliza Acton, Modern Cookery for Private Families (1845), 'A Baked Irish Stew'",
+  "source_url": "https://www.gutenberg.org/ebooks/72482",
+  "servings": 5,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "mutton",
+   "irish",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Acton's 1845 oven variant of the national dish: a brown upright Nottingham jar filled with alternate layers of mutton or beef, sliced potatoes and mild onions, the top closely covered with whole pared potatoes and browned in a moderate oven. She confesses she never tried the receipt herself -- it came from friends who keep an excellent table.",
+  "source_text": "A BAKED IRISH STEW. Fill a brown upright Nottingham jar with alternate layers of mutton (or beef), sliced potatoes, and mild onions; and put in water and seasoning as above; cover the top closely with whole potatoes (pared), and send the stew to a moderate oven. The potatoes on the top should be well cooked and browned before the stew is served. We have not considered it necessary to try this receipt, which was given to us by some friends who keep an excellent table, and who recommended it much. It is, of course, suited only to a quite plain family dinner. The onions can be omitted when their flavour is not liked.",
+  "method": [
+   "A BAKED IRISH STEW.",
+   "Fill a brown upright Nottingham jar with alternate layers of mutton (or beef), sliced potatoes, and mild onions; and put in water and seasoning as above; cover the top closely with whole potatoes (pared), and send the stew to a moderate oven.",
+   "The potatoes on the top should be well cooked and browned before the stew is served.",
+   "We have not considered it necessary to try this receipt, which was given to us by some friends who keep an excellent table, and who recommended it much.",
+   "It is, of course, suited only to a quite plain family dinner.",
+   "The onions can be omitted when their flavour is not liked."
+  ],
+  "ingredients": [
+   {
+    "name": "mutton cutlets",
+    "qty": 908,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "the same proportions as An Irish Stew"
+   },
+   {
+    "name": "potatoes, pared",
+    "qty": 1816,
+    "unit": "g",
+    "pantry": "potato",
+    "note": "sliced thick"
+   },
+   {
+    "name": "mild onions",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "optional"
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "water",
+    "qty": 355,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "as for An Irish Stew"
+   }
+  ]
+ },
+ {
+  "id": "mp-modern-potato-pasty",
+  "title": "Modern Potato Pasty",
+  "era": "victorian",
+  "year": "1845",
+  "region": "England",
+  "source": "Eliza Acton, Modern Cookery for Private Families (1845), 'Modern Potato Pasty'",
+  "source_url": "https://www.gutenberg.org/ebooks/72482",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "pie",
+   "mutton",
+   "victorian"
+  ],
+  "confidence": "verified",
+  "history": "Acton's 'excellent family dish' from the 1845 Modern Cookery: two to three pounds of mutton cutlets under a crust of smoothly-mashed potato fully three inches thick, baked in a tin mould with a steam valve, and carried to table with the lid lifted only after it is set down. She offers variations with chicken, veal and oysters, pork and sage, or partridges and rabbits.",
+  "source_text": "MODERN POTATO PASTY. (An excellent family dish.) A tin mould of the construction shown in the plate, with a perforated moveable top, and a small valve to allow the escape of the steam, must be had for this pasty, which is a good family dish, and which may be varied in numberless ways. Arrange at the bottom of the mould from two to three pounds of mutton cutlets, freed, according to the taste, from all, or from the greater portion of the fat, then washed, lightly dredged on both sides with flour, and seasoned with salt and pepper, or cayenne. Pour to them sufficient broth or water to make the gravy, and add to it at pleasure, a tablespoonful of mushroom catsup or of Harvey’s sauce. Have ready boiled, and very smoothly mashed, with about an ounce of butter, and a spoonful or two of milk or cream to each pound, as many good potatoes as will form a crust to the pasty of quite three inches thick; put the cover on the mould and arrange these equally upon it, leaving them a little rough on the surface. Bake the pasty in a moderate oven from three-quarters of an hour to an hour and a quarter, according to its size and its contents. Pin a folded napkin neatly round the mould, before it is served, and have ready a hot dish to receive the cover, which must not be lifted off until after the pasty is on the table. Chicken, or veal and oysters; delicate pork chops with a seasoning of sage and a little parboiled onion, or an eschalot or two finely minced; partridges or rabbits neatly carved, mixed with small mushrooms, and moistened with a little good stock, will all give excellent varieties of this dish, which may be made likewise with highly seasoned slices of salmon freed from the skin, sprinkled with fine herbs or intermixed with shrimps; clarified butter, rich veal stock, or good white wine, may be poured to them to form the gravy. To thicken this, a little flour should be dredged upon the fish before it is laid into the mould. Other kinds, such as cod, mullet, mackerel in fillets, salt fish (previously kept at the point of boiling until three parts done, then pulled into flakes, and put into the mould with hard eggs sliced, a little cream, flour, butter, cayenne, and anchovy-essence, and baked with mashed parsneps on the top), will all answer well for this pasty. Veal, when used for it, should be well beaten first: sweetbreads, sliced, may be laid in with it. For a pasty of moderate size, two pounds, or two and a half of meat, and from three to four of potatoes, will be sufficient; a quarter of a pint of milk or cream, two small teaspoonsful of salt, and from one to two ounces of butter must be mixed up with these last.[115] Footnote 115: A larger proportion of cream and butter well dried into the potatoes over a gentle fire after they are mashed, will render the crust of the pasty richer and finer.",
+  "method": [
+   "MODERN POTATO PASTY.",
+   "(An excellent family dish.) A tin mould of the construction shown in the plate, with a perforated moveable top, and a small valve to allow the escape of the steam, must be had for this pasty, which is a good family dish, and which may be varied in numberless ways.",
+   "Arrange at the bottom of the mould from two to three pounds of mutton cutlets, freed, according to the taste, from all, or from the greater portion of the fat, then washed, lightly dredged on both sides with flour, and seasoned with salt and pepper, or cayenne.",
+   "Pour to them sufficient broth or water to make the gravy, and add to it at pleasure, a tablespoonful of mushroom catsup or of Harvey’s sauce.",
+   "Have ready boiled, and very smoothly mashed, with about an ounce of butter, and a spoonful or two of milk or cream to each pound, as many good potatoes as will form a crust to the pasty of quite three inches thick; put the cover on the mould and arrange these equally upon it, leaving them a little rough on the surface.",
+   "Bake the pasty in a moderate oven from three-quarters of an hour to an hour and a quarter, according to its size and its contents.",
+   "Pin a folded napkin neatly round the mould, before it is served, and have ready a hot dish to receive the cover, which must not be lifted off until after the pasty is on the table.",
+   "Chicken, or veal and oysters; delicate pork chops with a seasoning of sage and a little parboiled onion, or an eschalot or two finely minced; partridges or rabbits neatly carved, mixed with small mushrooms, and moistened with a little good stock, will all give excellent varieties of this dish, which may be made likewise with highly seasoned slices of salmon freed from the skin, sprinkled with fine herbs or intermixed with shrimps; clarified butter, rich veal stock, or good white wine, may be poured to them to form the gravy.",
+   "To thicken this, a little flour should be dredged upon the fish before it is laid into the mould.",
+   "Other kinds, such as cod, mullet, mackerel in fillets, salt fish (previously kept at the point of boiling until three parts done, then pulled into flakes, and put into the mould with hard eggs sliced, a little cream, flour, butter, cayenne, and anchovy-essence, and baked with mashed parsneps on the top), will all answer well for this pasty.",
+   "Veal, when used for it, should be well beaten first: sweetbreads, sliced, may be laid in with it.",
+   "For a pasty of moderate size, two pounds, or two and a half of meat, and from three to four of potatoes, will be sufficient; a quarter of a pint of milk or cream, two small teaspoonsful of salt, and from one to two ounces of butter must be mixed up with these last.[115] Footnote 115: A larger proportion of cream and butter well dried into the potatoes over a gentle fire after they are mashed, will render the crust of the pasty richer and finer."
+  ],
+  "ingredients": [
+   {
+    "name": "mutton cutlets",
+    "qty": 1362,
+    "unit": "g",
+    "pantry": "mutton",
+    "note": "two to three pounds"
+   },
+   {
+    "name": "smoothly-mashed potatoes",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "spread fully three inches thick as the crust"
+   },
+   {
+    "name": "butter",
+    "qty": 28,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "worked into the mashed potato, with a spoonful or two of milk or cream to each pound"
+   },
+   {
+    "name": "pepper and salt",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   },
+   {
+    "name": "mushroom-catsup or Harvey's sauce",
+    "qty": 15,
+    "unit": "g",
+    "pantry": "mushrooms",
+    "note": "at pleasure, added to the gravy"
+   }
+  ]
+ },
+ {
+  "id": "mp-beef-soup-the-very-best",
+  "title": "Beef Soup (The Very Best)",
+  "era": "georgian",
+  "year": "1800",
+  "region": "United States of America",
+  "source": "Famous Old Receipts Used a Hundred Years and More (1908), contributed by Mrs. Charles B. Maury, Washington, D. C.",
+  "source_url": "https://www.gutenberg.org/ebooks/77552",
+  "servings": 4,
+  "tags": [
+   "meat and potatoes",
+   "soup",
+   "beef",
+   "american",
+   "georgian"
+  ],
+  "confidence": "verified",
+  "history": "Contributed by Mrs. Charles B. Maury of Washington, D.C. to the 1908 collection Famous Old Receipts Used a Hundred Years and More, which gathered family manuscripts going back to the 1700s. A shin of beef simmered six hours with turnips, carrots and Irish potatoes -- the soup stock of the early American kitchen, made in the era before stock cubes.",
+  "source_text": "BEEF SOUP--(THE VERY BEST). Contributed by Mrs. Charles B. Maury, Washington, D. C. Get a good shin of beef and break the bones well. Put on fire in 1 gallon of cold water and let simmer slowly for 6 hours, boil until scum ceases to rise, skimming well. Then add 2 turnips chopped fine, 2 carrots, 2 Irish potatoes, and in season ½ doz. ears of corn cut from cob adding cob and let remain until you thicken soup. Tomatoes and ochra are always the greatest improvement, 1 pint of each. The more tomatoes the better, either canned or fresh. Just before dinner thicken with about 1 teacup of flour well mixed with cold water. Browning the flour gives a better flavor. Boil a few minutes after adding flour.",
+  "method": [
+   "BEEF SOUP--(THE VERY BEST).",
+   "Contributed by Mrs.",
+   "Charles B.",
+   "Maury, Washington, D.",
+   "C.",
+   "Get a good shin of beef and break the bones well.",
+   "Put on fire in 1 gallon of cold water and let simmer slowly for 6 hours, boil until scum ceases to rise, skimming well.",
+   "Then add 2 turnips chopped fine, 2 carrots, 2 Irish potatoes, and in season ½ doz. ears of corn cut from cob adding cob and let remain until you thicken soup.",
+   "Tomatoes and ochra are always the greatest improvement, 1 pint of each.",
+   "The more tomatoes the better, either canned or fresh.",
+   "Just before dinner thicken with about 1 teacup of flour well mixed with cold water.",
+   "Browning the flour gives a better flavor.",
+   "Boil a few minutes after adding flour."
+  ],
+  "ingredients": [
+   {
+    "name": "shin of beef",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "beef_shin",
+    "note": "a good-sized shin, the bones well broken"
+   },
+   {
+    "name": "water",
+    "qty": 3785,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "cold"
+   },
+   {
+    "name": "turnips",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "mixed_veg",
+    "note": "chopped fine"
+   },
+   {
+    "name": "carrots",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "carrots",
+    "note": "2"
+   },
+   {
+    "name": "Irish potatoes",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "2"
+   },
+   {
+    "name": "ears of corn",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "grain",
+    "note": "in season, cut from the cob, adding the cob to the soup"
+   },
+   {
+    "name": "tomatoes",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "tomatoes",
+    "note": "canned or fresh -- 'the more the better'"
+   },
+   {
+    "name": "ochra (okra)",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "misc",
+    "note": "'always the greatest improvement'"
+   },
+   {
+    "name": "flour",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "flour",
+    "note": "about a teacup, well mixed with cold water to thicken; browning the flour gives a better flavor"
+   }
+  ]
+ },
+ {
+  "id": "mp-a-typical-old-virginia-receipt",
+  "title": "A Typical Old Virginia Receipt",
+  "era": "georgian",
+  "year": "1800",
+  "region": "United States of America",
+  "source": "Famous Old Receipts Used a Hundred Years and More (1908), contributed by Mrs. Junius B. Mosby, Richmond, Va.",
+  "source_url": "https://www.gutenberg.org/ebooks/77552",
+  "servings": 12,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "chicken",
+   "american",
+   "virginia",
+   "georgian"
+  ],
+  "confidence": "verified",
+  "history": "Contributed by Mrs. Junius B. Mosby of Richmond, Virginia to the 1908 collection of Famous Old Receipts, from manuscripts 'used a hundred years and more.' Chicken and bacon stewed down in an iron pot with tomatoes, butter beans, onions, Irish potatoes and corn -- a Brunswick-stew pattern from the Old Dominion, cooked slowly and stirred constantly against burning.",
+  "source_text": "A TYPICAL OLD VIRGINIA RECEIPT. Contributed by Mrs. Junius B. Mosby, Richmond, Va. Six quarts of water in an iron pot, 2 medium size chickens, 2 slices bacon. Boil until meat is falling to pieces. Take out and chop fine, putting meat and bones back in pot. Add 6 large tomatoes, 1 pint butter beans, 6 medium size onions, season with salt, red and black pepper to taste. After this has cooked for 1 hour, add 6 Irish potatoes cut in slices. One-half hour before serving add 6 ears corn with grain split, and ¼ lb. of butter. Best to cook in thick iron pot and constantly stir to prevent burning.",
+  "method": [
+   "A TYPICAL OLD VIRGINIA RECEIPT.",
+   "Contributed by Mrs.",
+   "Junius B.",
+   "Mosby, Richmond, Va.",
+   "Boil until meat is falling to pieces.",
+   "Take out and chop fine, putting meat and bones back in pot.",
+   "Add 6 large tomatoes, 1 pint butter beans, 6 medium size onions, season with salt, red and black pepper to taste.",
+   "After this has cooked for 1 hour, add 6 Irish potatoes cut in slices.",
+   "One-half hour before serving add 6 ears corn with grain split, and ¼ lb. of butter.",
+   "Best to cook in thick iron pot and constantly stir to prevent burning."
+  ],
+  "ingredients": [
+   {
+    "name": "water",
+    "qty": 5676,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "in an iron pot"
+   },
+   {
+    "name": "chickens",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "chicken",
+    "note": "of medium size"
+   },
+   {
+    "name": "bacon",
+    "qty": 2,
+    "unit": "ea",
+    "pantry": "bacon",
+    "note": "slices"
+   },
+   {
+    "name": "large tomatoes",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "tomatoes",
+    "note": "6"
+   },
+   {
+    "name": "butter beans",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "beans",
+    "note": "shelled"
+   },
+   {
+    "name": "onions",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "6"
+   },
+   {
+    "name": "Irish potatoes",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "6"
+   },
+   {
+    "name": "green corn",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "grain",
+    "note": "ears; the grain split before adding"
+   },
+   {
+    "name": "butter",
+    "qty": 114,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "added one-half hour before serving"
+   },
+   {
+    "name": "salt, red and black pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   }
+  ]
+ },
+ {
+  "id": "mp-an-old-virginia-recipe-for-brunswick-stew",
+  "title": "An Old Virginia Recipe for Brunswick Stew",
+  "era": "georgian",
+  "year": "1800",
+  "region": "United States of America",
+  "source": "Famous Old Receipts Used a Hundred Years and More (1908), contributed by Mrs. Robert H. Maury, Richmond, Va.",
+  "source_url": "https://www.gutenberg.org/ebooks/77552",
+  "servings": 10,
+  "tags": [
+   "meat and potatoes",
+   "stew",
+   "squirrel",
+   "american",
+   "virginia",
+   "georgian"
+  ],
+  "confidence": "verified",
+  "history": "Brunswick stew as the old Virginia families actually cooked it, contributed by Mrs. Robert H. Maury of Richmond to the 1908 Famous Old Receipts: squirrels or chicken stewed three hours with butter beans, corn, potatoes and tomatoes, buttered and floured at the last. Squirrel was the original meat of the Brunswick County pot; chicken is the receipt's stated substitute.",
+  "source_text": "AN OLD VIRGINIA RECIPE FOR BRUNSWICK STEW. Contributed by Mrs. Robert H. Maury, Richmond, Va. Two or three squirrels, 1 qt. of tomatoes peeled and sliced, 1 pt. butter beans, 6 potatoes parboiled and sliced, 6 ears green corn cut from cob, ½ lb. butter, 1 teaspoon ground black pepper, ½ teaspoon cayenne, 1 gal. water, 1 tablespoon salt, 2 teaspoons sugar, 1 onion cut up. Put on water with salt in it and boil up 5 minutes. Put in the onions, beans, corn and potatoes. Pepper chicken or squirrels, which must be cut into pieces, and laid in cold water to draw out the blood. Cover closely and stew 2½ hours very slowly, stirring frequently from the bottom. Then add tomatoes and sugar and stew an hour longer. Ten minutes before you take it from the fire add the butter cut in bits the size of a walnut and rolled in flour. Give a final boil, and serve for dinner.",
+  "method": [
+   "AN OLD VIRGINIA RECIPE FOR BRUNSWICK STEW.",
+   "Contributed by Mrs.",
+   "Robert H.",
+   "Maury, Richmond, Va.",
+   "Put on water with salt in it and boil up 5 minutes.",
+   "Put in the onions, beans, corn and potatoes.",
+   "Pepper chicken or squirrels, which must be cut into pieces, and laid in cold water to draw out the blood.",
+   "Cover closely and stew 2½ hours very slowly, stirring frequently from the bottom.",
+   "Then add tomatoes and sugar and stew an hour longer.",
+   "Ten minutes before you take it from the fire add the butter cut in bits the size of a walnut and rolled in flour.",
+   "Give a final boil, and serve for dinner."
+  ],
+  "ingredients": [
+   {
+    "name": "squirrels",
+    "qty": 3,
+    "unit": "ea",
+    "pantry": "misc",
+    "note": "two or three"
+   },
+   {
+    "name": "water",
+    "qty": 3785,
+    "unit": "ml",
+    "pantry": "water",
+    "note": "1 gallon"
+   },
+   {
+    "name": "tomatoes",
+    "qty": 946,
+    "unit": "ml",
+    "pantry": "tomatoes",
+    "note": "peeled and sliced"
+   },
+   {
+    "name": "butter beans",
+    "qty": 473,
+    "unit": "ml",
+    "pantry": "beans",
+    "note": "shelled"
+   },
+   {
+    "name": "Irish potatoes",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "parboiled and sliced"
+   },
+   {
+    "name": "green corn",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "grain",
+    "note": "ears; the corn cut from the cob"
+   },
+   {
+    "name": "onion",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "cut up"
+   },
+   {
+    "name": "butter",
+    "qty": 227,
+    "unit": "g",
+    "pantry": "butter",
+    "note": "cut in bits the size of a walnut and rolled in flour, ten minutes before serving"
+   },
+   {
+    "name": "ground black pepper",
+    "qty": 5,
+    "unit": "ml",
+    "pantry": "pepper",
+    "note": "1 teaspoon"
+   },
+   {
+    "name": "cayenne",
+    "qty": 2,
+    "unit": "ml",
+    "pantry": "chili_flakes",
+    "note": "1/2 teaspoon"
+   },
+   {
+    "name": "salt",
+    "qty": 15,
+    "unit": "ml",
+    "pantry": "salt",
+    "note": "1 tablespoon"
+   },
+   {
+    "name": "sugar",
+    "qty": 8,
+    "unit": "g",
+    "pantry": "sugar",
+    "note": "2 teaspoons"
+   }
+  ]
+ },
+ {
+  "id": "mp-philadelphia-famous-old-pepper-pot",
+  "title": "Philadelphia Famous Old Pepper Pot",
+  "era": "georgian",
+  "year": "1800",
+  "region": "United States of America",
+  "source": "Famous Old Receipts Used a Hundred Years and More (1908), contributed by A daughter of the old Higgenbottom family",
+  "source_url": "https://www.gutenberg.org/ebooks/77552",
+  "servings": 8,
+  "tags": [
+   "meat and potatoes",
+   "soup",
+   "tripe",
+   "american",
+   "philadelphia",
+   "georgian"
+  ],
+  "confidence": "verified",
+  "history": "The pepper pot that made Philadelphia street vendors famous, contributed to the 1908 Famous Old Receipts from a daughter of the old Higgenbottom family: veal knuckle and mixed tripe simmered for hours, finished with pepper and dumplings. Washington is said to have been served pepper pot at Valley Forge; the dish is older than the Republic.",
+  "source_text": "PHILADELPHIA FAMOUS OLD PEPPER POT. From a Daughter of the Old Higgenbottom Family. Knuckle of veal, 6 lbs. of best mixed tripe. Boil them well covered with water in separate large pots, three hours at least. When cold skim all grease off, and put the two liquors in one large pot. Cut the tripe up in pieces the size of a large dice, also some of the veal. Take 6 large white potatoes and 4 onions. Make a dough rolled out as for shortening, and make little balls of it in the hand the size of a large pea. When the soup is boiling drop them in, a couple at a time. Thicken the soup a little with flour paste. Season to taste with salt, pepper and pot-herbs, half a box of sweet marjoram, half a box of thyme. The soup when all cooked, should be very full of the above things.",
+  "method": [
+   "PHILADELPHIA FAMOUS OLD PEPPER POT.",
+   "From a Daughter of the Old Higgenbottom Family.",
+   "Boil them well covered with water in separate large pots, three hours at least.",
+   "When cold skim all grease off, and put the two liquors in one large pot.",
+   "Cut the tripe up in pieces the size of a large dice, also some of the veal.",
+   "Take 6 large white potatoes and 4 onions.",
+   "Make a dough rolled out as for shortening, and make little balls of it in the hand the size of a large pea.",
+   "When the soup is boiling drop them in, a couple at a time.",
+   "Thicken the soup a little with flour paste.",
+   "Season to taste with salt, pepper and pot-herbs, half a box of sweet marjoram, half a box of thyme.",
+   "The soup when all cooked, should be very full of the above things."
+  ],
+  "ingredients": [
+   {
+    "name": "knuckle of veal",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "veal",
+    "note": "1"
+   },
+   {
+    "name": "best mixed tripe",
+    "qty": 2724,
+    "unit": "g",
+    "pantry": "misc",
+    "note": "6 lbs"
+   },
+   {
+    "name": "water",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "water",
+    "note": "well covering the meat, boiled in two pots"
+   },
+   {
+    "name": "large white potatoes",
+    "qty": 6,
+    "unit": "ea",
+    "pantry": "potato",
+    "note": "6"
+   },
+   {
+    "name": "onions",
+    "qty": 4,
+    "unit": "ea",
+    "pantry": "onion",
+    "note": "4"
+   },
+   {
+    "name": "flour paste",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "flour",
+    "note": "a little, to thicken the soup"
+   },
+   {
+    "name": "dough for small dumplings",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "misc",
+    "note": "rolled as for shortening, torn into pieces the size of a large pea"
+   },
+   {
+    "name": "sweet marjoram and thyme",
+    "qty": 1,
+    "unit": "ea",
+    "pantry": "herbs",
+    "note": "half a box of each"
+   },
+   {
+    "name": "salt and pepper",
+    "qty": 1.0,
+    "unit": "ea",
+    "pantry": "salt",
+    "note": "to taste"
+   }
+  ]
+ }
+]
