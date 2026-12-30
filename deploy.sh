@@ -15,13 +15,18 @@ set -euo pipefail
 PROJ=/home/haus/historical-kitchen
 REPO=historical-kitchen
 OWNER=ShandorDD
+SSH_URL="git@github.com:${OWNER}/${REPO}.git"
 TOKEN_FILE=$HOME/.config/hermes/github_token
 
-if [[ ! -f "$TOKEN_FILE" ]]; then
-  echo "FATAL: no token at $TOKEN_FILE" >&2
-  exit 1
+# The API token is only needed to CREATE the repo and to nudge the Pages
+# build early.  Pushes go over SSH, so an expired token no longer blocks a
+# deploy of an existing repo (it bit us 2026-12-29: every stored token had
+# expired and the 401 killed the script before the push ever ran).
+TOKEN=""
+[[ -f "$TOKEN_FILE" ]] && TOKEN=$(cat "$TOKEN_FILE")
+if [[ -z "$TOKEN" ]]; then
+  echo "NOTE: no token at $TOKEN_FILE -- SSH push only; repo creation/API nudges disabled." >&2
 fi
-TOKEN=$(cat "$TOKEN_FILE")
 
 cd "$PROJ"
 
@@ -54,34 +59,46 @@ else
   echo "Committed $(git rev-parse --short HEAD)."
 fi
 
-# --- create the repo if it is not there yet
-if ! curl -s -o /dev/null -w "%{http_code}" -H "Authorization: token $TOKEN" \
-     "https://api.github.com/repos/$OWNER/$REPO" | grep -q 200; then
+# --- is the repo already on GitHub?  Ask over SSH; no token needed.
+if git ls-remote --exit-code "$SSH_URL" HEAD >/dev/null 2>&1; then
+  :  # repo exists, nothing to create
+elif [[ -n "$TOKEN" ]]; then
   echo "Creating repo $OWNER/$REPO..."
   curl -s -X POST -H "Authorization: token $TOKEN" \
        -H "Content-Type: application/json" \
        -d "{\"name\":\"$REPO\",\"description\":\"Cook 2,000 years of history from what is already in your kitchen. Era filter, pantry matching, modern substitutes, scaling.\",\"private\":false,\"has_pages\":true}" \
        "https://api.github.com/user/repos" -o /tmp/createrepo.json -w "HTTP %{http_code}\n"
-  git remote add origin "https://github.com/$OWNER/$REPO.git"
+else
+  echo "FATAL: repo $OWNER/$REPO not reachable over SSH and no API token to create it." >&2
+  exit 1
+fi
+
+if git remote get-url origin >/dev/null 2>&1; then
+  git remote set-url origin "$SSH_URL"
+else
+  git remote add origin "$SSH_URL"
 fi
 
 git push origin main
 echo "Pushed main."
 
-# --- enable Pages (legacy build, served from main root)
-curl -s -X POST -H "Authorization: token $TOKEN" \
-     -H "Content-Type: application/json" \
-     -d '{"source":{"branch":"main","path":"/"}}' \
-     "https://api.github.com/repos/$OWNER/$REPO/pages" \
-     -o /tmp/pages.json -w "Pages API: HTTP %{http_code}\n"
-
-# --- trigger a build explicitly.  A push does not always start one, and a
-# --- site that still serves the old file looks exactly like a failed deploy.
-curl -s -X POST -H "Authorization: token $TOKEN" \
-     -H "Content-Type: application/json" \
-     -d '{"source":{"branch":"main","path":"/"}}' \
-     "https://api.github.com/repos/$OWNER/$REPO/pages/builds" \
-     -o /tmp/build.json -w "Build API: HTTP %{http_code}\n"
+# --- enable Pages + nudge a build, when a token exists.  Best-effort only:
+# --- a push to main starts a Pages build on its own, and the md5 loop below
+# --- is the real gate, so these calls must never kill the deploy.
+if [[ -n "$TOKEN" ]]; then
+  curl -s -X POST -H "Authorization: token $TOKEN" \
+       -H "Content-Type: application/json" \
+       -d '{"source":{"branch":"main","path":"/"}}' \
+       "https://api.github.com/repos/$OWNER/$REPO/pages" \
+       -o /tmp/pages.json -w "Pages API: HTTP %{http_code}\n" || true
+  curl -s -X POST -H "Authorization: token $TOKEN" \
+       -H "Content-Type: application/json" \
+       -d '{"source":{"branch":"main","path":"/"}}' \
+       "https://api.github.com/repos/$OWNER/$REPO/pages/builds" \
+       -o /tmp/build.json -w "Build API: HTTP %{http_code}\n" || true
+else
+  echo "Skipping Pages API nudges (no token); the push itself triggers the build."
+fi
 
 echo "---"
 echo "URL: https://$OWNER.github.io/$REPO/"
